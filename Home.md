@@ -37,3 +37,25 @@ Folgende Schwerpunkte sollen im Rahmen der Bachelorarbeit betrachtet werden:
 * Erstellung einer Simulationsumgebung
  * Nutzung von vielen und unterschiedlichen Sensorknoten
  * Modellierung, Datenvisualisierung und Test
+
+###Supervisor
+Prof. Dr. Wolfram Hardt
+Technische Universität Chemnitz
+Fakultät Informatik
+Professur Technische Informatik
+Straße der Nationen 62, Raum 1/016a
+D-09111 Chemnitz
+Tel: +49 371 531 - 25550
+Fax: +49 371 531 - 25559
+Mail: hardt@cs.tu-chemnitz.de
+
+###Mentor
+Dipl.-Inf. Mirko Lippmann
+Technische Universität Chemnitz
+Fakultät Informatik
+Professur Technische Informatik
+Straße der Nationen 62, Raum 1/022
+D-09111 Chemnitz
+Tel: +49 371 531 - 38646
+Fax: +49 371 531 - 8 38646
+Mail: mirko.lippmann@cs.tu-chemnitz.de
