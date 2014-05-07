@@ -10,6 +10,6 @@
 
 * track
 * phenomenos
-* * clusterd phenomenos
-* * isolated phenomenos
-* * multiple clustered phenomenos
+ * clusterd phenomenos
+ * isolated phenomenos
+ * multiple clustered phenomenos
