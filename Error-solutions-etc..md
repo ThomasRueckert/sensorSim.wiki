@@ -11,6 +11,7 @@
 
 or 
 
+execute from mixim root directory:
 `find . -type d -exec sh -c '(cd {} && opp_msgc -I ./ *.msg)' \;`
 
 [source: google groups](https://groups.google.com/forum/#!msg/omnetpp/-64IaJhkAT4/wfdJwYVBRtwJ)
