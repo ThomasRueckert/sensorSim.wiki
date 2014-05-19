@@ -9,9 +9,8 @@
 4. Start the build by "make"
 5. Import the just built project using the omnet++ IDE
 
-or 
+or/and execute from mixim root directory:
 
-execute from mixim root directory:
 `find . -type d -exec sh -c '(cd {} && opp_msgc -I ./ *.msg)' \;`
 
 [source: google groups](https://groups.google.com/forum/#!msg/omnetpp/-64IaJhkAT4/wfdJwYVBRtwJ)
