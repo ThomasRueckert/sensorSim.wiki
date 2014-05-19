@@ -4,6 +4,7 @@
 > for example: modules/mac/./Mac80211.h:28:27: fatal error: Mac80211Pkt_m.h: No such file or directory
 
 `1. Extract "mixim-2.3.tar.gz" (tar xvzf mixim-2.3.tar.gz)
+
 2. Change into the directory just extracted (cd mixim-2.3)
 3. Execute "make makefiles"
 4. Start the build by "make"
