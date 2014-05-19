@@ -1,3 +1,18 @@
+# Tutorials
+
+## tictoc (omnetpp)
+
+http://www.omnetpp.org/doc/omnetpp/tictoc-tutorial/
+
+## overview omnetpp documentation + tutorials/guides
+
+http://www.omnetpp.org/documentation
+
+## MiXiM
+
+(http://sourceforge.net/apps/trac/mixim/)
+
+
 # Was soll simuliert werden:
 
 ## zu messen
@@ -13,18 +28,4 @@
  * clusterd phenomenos
  * isolated phenomenos
  * multiple clustered phenomenos
-
-# Tutorials
-
-## tictoc (omnetpp)
-
-http://www.omnetpp.org/doc/omnetpp/tictoc-tutorial/
-
-## overview omnetpp documentation + tutorials/guides
-
-http://www.omnetpp.org/documentation
-
-## MiXiM
-
-(http://sourceforge.net/apps/trac/mixim/)
 
