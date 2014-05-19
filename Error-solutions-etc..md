@@ -15,7 +15,7 @@ or/and execute from mixim root directory:
 
 [source: google groups](https://groups.google.com/forum/#!msg/omnetpp/-64IaJhkAT4/wfdJwYVBRtwJ)
 
-# Some projects cannot be imported because they already exist in the workspace error in Eclipse
+### Some projects cannot be imported because they already exist in the workspace error in Eclipse
 
 > Uncheck the "copy projects into workspace" checkbox, and then click "refresh" button, you will be able to import the project
 
