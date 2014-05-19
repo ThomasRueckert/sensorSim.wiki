@@ -1,8 +1,7 @@
 Welcome to the sensorSim wiki!
 
 ###Bachelorarbeit – Thomas Rückert
-
-#"Modellierung und Integration von Sensorknoten in einer Simulationsumgebung"
+##"Modellierung und Integration von Sensorknoten in einer Simulationsumgebung"
 
 In drahtlosen Sensornetzwerken werden Sensorknoten eingesetzt, die unterschiedliche Aufgaben haben. Dies
 ist in den meisten Fällen das Sammeln von Daten mit der vorhandenen Sensorik. Diese Daten werden zu einer
