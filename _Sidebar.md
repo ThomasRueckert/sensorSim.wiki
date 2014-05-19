@@ -6,6 +6,6 @@
 
 [Docs](https://github.com/ThomasRueckert/sensorSim/wiki/Informationen-Tutorials#docs)
 
-[Tutorials](https://github.com/ThomasRueckert/sensorSim/wiki/Informationen-Tutorials#tictoc-omnetpp)
+[Tutorials](https://github.com/ThomasRueckert/sensorSim/wiki/Informationen-Tutorials#tutorials)
 
 [Info-Collection](https://github.com/ThomasRueckert/sensorSim/wiki/Informationen-Tutorials#was-soll-simuliert-werden)
