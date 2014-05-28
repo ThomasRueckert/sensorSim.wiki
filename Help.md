@@ -3,7 +3,9 @@
 inside omnetpp folder:
 
 > . setenv
+
 > cd ide/
+
 > ./omnetpp
 
 ### compiling a project
@@ -11,5 +13,7 @@ inside omnetpp folder:
 at first you need to setenv
 
 > cd [Projectpath]/[Projectname]/
+
 > opp_makemake
+
 > make
