@@ -10,8 +10,7 @@ herstellen kann.
 
 Um beispielsweise unterschiedliche Routingverfahren oder das Langzeitverhalten des Netzwerkes bzgl. des
 Energieverbrauches testen zu können, müssen große Netzwerke mit mehreren tausend Sensorknoten simuliert
-werden. Einer dieser Simulationsumgebungen ist OMNeT++. Für die drahtlosen Netzwerke soll Simulationsmo-
-del MiXiM Anwendung finden.
+werden. Einer dieser Simulationsumgebungen ist OMNeT++. Für die drahtlosen Netzwerke soll Simulationsmodel MiXiM Anwendung finden.
 
 Im Rahmen dieser Arbeit soll eine Simulationsumgebung in OMNeT++ entworfen werden, sodass die verwendeten virtuellen Sensorknoten unterschiedliche Umweltparameter aus ihrer Umgebung aufnehmen können.
 Um dies realisieren zu können, ist es notwendig, dass auch die Sensorknoten über eine entsprechende Anzahl
