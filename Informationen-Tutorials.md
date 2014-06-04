@@ -1,5 +1,9 @@
 ## Docs
 
+* API Reference
+
+http://mixim.sourceforge.net/doc-2.1/MiXiM/doc/doxy/main.html
+
 * Simulating wireless and mobile networks in OMNeT++ the MiXiM vision
 
 http://dl.acm.org/citation.cfm?id=1416302
