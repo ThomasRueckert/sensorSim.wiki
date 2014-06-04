@@ -1,6 +1,10 @@
 # Docs
 
+Simulating wireless and mobile networks in OMNeT++ the MiXiM vision
 http://dl.acm.org/citation.cfm?id=1416302
+
+Simulating Wireless Sensor Networks with OMNeT++ 
+http://sslab.cs.nthu.edu.tw/~welentsai/WSN/SensorSimulator-IEEE-Computers.pdf
 
 # Tutorials
 
