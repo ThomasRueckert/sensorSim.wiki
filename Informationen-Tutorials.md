@@ -1,28 +1,28 @@
 ## Docs
 
-###Simulating wireless and mobile networks in OMNeT++ the MiXiM vision
+* Simulating wireless and mobile networks in OMNeT++ the MiXiM vision
 
 http://dl.acm.org/citation.cfm?id=1416302
 
-###Simulating Wireless Sensor Networks with OMNeT++ 
+* Simulating Wireless Sensor Networks with OMNeT++ 
 
 http://sslab.cs.nthu.edu.tw/~welentsai/WSN/SensorSimulator-IEEE-Computers.pdf
 
 ## Tutorials
 
-### Learning OMNeT++
+* Learning OMNeT++
 
 http://proquest.tech.safaribooksonline.de/9781849697149
 
-### tictoc (omnetpp)
+* tictoc (omnetpp)
 
 http://www.omnetpp.org/doc/omnetpp/tictoc-tutorial/
 
-### overview omnetpp documentation + tutorials/guides
+* overview omnetpp documentation + tutorials/guides
 
 http://www.omnetpp.org/documentation
 
-### MiXiM
+* MiXiM
 
 (http://sourceforge.net/apps/trac/mixim/)
 
