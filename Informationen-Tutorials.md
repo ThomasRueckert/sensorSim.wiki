@@ -4,6 +4,10 @@
 
 http://mixim.sourceforge.net/doc-2.1/MiXiM/doc/doxy/main.html
 
+* Model Documentation
+
+http://mixim.sourceforge.net/doc/MiXiM/doc/neddoc/index.html
+
 * Simulating wireless and mobile networks in OMNeT++ the MiXiM vision
 
 http://dl.acm.org/citation.cfm?id=1416302
