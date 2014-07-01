@@ -18,10 +18,6 @@ http://sslab.cs.nthu.edu.tw/~welentsai/WSN/SensorSimulator-IEEE-Computers.pdf
 
 ## Tutorials
 
-* Learning OMNeT++
-
-http://proquest.tech.safaribooksonline.de/9781849697149
-
 * tictoc (omnetpp)
 
 http://www.omnetpp.org/doc/omnetpp/tictoc-tutorial/
