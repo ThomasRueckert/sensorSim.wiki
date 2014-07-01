@@ -16,6 +16,10 @@ http://dl.acm.org/citation.cfm?id=1416302
 
 http://sslab.cs.nthu.edu.tw/~welentsai/WSN/SensorSimulator-IEEE-Computers.pdf
 
+* Class Diagram Syntax
+
+https://www.fbi.h-da.de/labore/case/uml/klassendiagramm.html
+
 ## Tutorials
 
 * tictoc (omnetpp)
