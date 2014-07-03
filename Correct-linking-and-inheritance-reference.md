@@ -12,6 +12,7 @@ Class Sensor
     //some methods and members
 }
 
+Register_Class(Sensor);
 Define_Module(Sensor);
 </pre>
 
@@ -38,6 +39,7 @@ Class Node
     //some methods and members
 }
 
+Register_Class(Node);
 Define_Module(Node);
 </pre>
 
