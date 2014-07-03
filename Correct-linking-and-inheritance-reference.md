@@ -33,12 +33,12 @@ Node.h:
 <pre>
 #include &lt;Sensor.h&gt;
 
-Class Sensor
+Class Node
 {
     //some methods and members
 }
 
-Define_Module(Sensor);
+Define_Module(Node);
 </pre>
 
 Node.ned:
