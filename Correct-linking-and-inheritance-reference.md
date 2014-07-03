@@ -2,6 +2,15 @@
 
 Both Sensor and a NIC have C-Code and NED-files, Sensor is a Module of the NIC (here called Node)
 
+Some very important statements:
+* inside the c-code
+ * Register_Class([Classname]);
+ * Define_Module([Classname]);
+ * include the parent class inside the child class
+* inside the NED files
+ * import the package to include inside the NED file
+
+
 ### Sensor
 
 Sensor.h:
