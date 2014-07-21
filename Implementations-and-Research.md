@@ -6,6 +6,16 @@
 
 ![Class Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/class-overview-v1.png)
 
+### Sensor Data Script
+
+* generateEnvironmentData.cc-file inside the root project folder
+* generates an xml-file with the given name with random values
+* to compile: <pre> g++ -o generateEnvironmentData generateEnvironmentData.cc </pre>
+
+> usage: (input filename without file extension)
+
+<pre> generateEnvironmentData [filename1] [filename2] ... [filename n]</pre>
+
 ## Research
 
 ### Mobility for the Nodes:
