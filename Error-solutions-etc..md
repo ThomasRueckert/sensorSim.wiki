@@ -1,5 +1,17 @@
 # Error solutions etc.
 
+### Error Code 139 in Omnet++
+
+> SIGSEV, segmentation fault
+
+<pre>
+valgrind --leak-check=full --track-origins=yes --show-reachable=yes \
+--log-file=valgrindlog.txt ./NAME_OF_YOUR_EXECUTABLE -r RUN_NUMBER -u \
+Cmdenv -c NAME_OF_YOUR_CONFIGURATION -n NED_PATH1; NED_PATH2 -l \
+LIB_PATH1 -l LIB_PATH2 --record-eventlog=false --debug-on-errors=false \
+./omnetpp.ini
+</pre>
+
 ### Error with generated *_m.h files when building mixim
 > for example: modules/mac/./Mac80211.h:28:27: fatal error: Mac80211Pkt_m.h: No such file or directory
 
