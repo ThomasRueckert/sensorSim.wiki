@@ -8,7 +8,7 @@
 
 ### Architecture Overview
 
-![Architecture Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/src/ElementOverview.png)
+![Architecture Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/ElementOverview.png)
 
 ### Sensor Data Script
 
