@@ -6,6 +6,10 @@
 
 ![Class Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/class-overview-v1.png)
 
+### Architecture Overview
+
+![Architecture Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/src/ElementOverview.png)
+
 ### Sensor Data Script
 
 * generateEnvironmentData.cc-file inside the root project folder
