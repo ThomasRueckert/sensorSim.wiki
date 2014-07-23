@@ -10,11 +10,26 @@
 
 ![Architecture Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/ElementOverview.png)
 
+### Bisherige Sensoren und Knoten
+
+Sensoren:
+* Temperatur
+* Luftdruck
+* Luftfeuchtigkeit
+
+Knoten:
+* Temperatursensor
+* Luftdrucksensor
+* Luftfeuchtigkeitsensor
+* Temperatur- und Luftfeuchtigkeitsensor
+
 ### Sensor Data Script
 
 * generateEnvironmentData.cc-file inside the root project folder
 * generates an xml-file with the given name with random values
 * to compile: <pre> g++ -o generateEnvironmentData generateEnvironmentData.cc </pre>
+
+
 
 > usage: (input filename without file extension)
 
