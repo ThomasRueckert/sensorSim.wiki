@@ -40,8 +40,9 @@ http://www.omnetpp.org/documentation
 ### zu messen
 
 * Temperatur
-* Feuchtigkeit
-* Bewegung
+* Luftfeuchtigkeit
+* Luftdruck
+* (Bewegung)
 
 ### Knotenanordnung
 
