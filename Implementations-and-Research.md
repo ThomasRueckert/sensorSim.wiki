@@ -10,6 +10,10 @@
 
 ![Architecture Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/ElementOverview.png)
 
+### NED-Module Structure
+
+![Class Overview](https://github.com/ThomasRueckert/sensorSim/raw/master/docs/NED-module-overview.png)
+
 ### Bisherige Sensoren und Knoten
 
 Sensoren:
