@@ -17,3 +17,15 @@ for ( int i = 0; i < count; i++) {
 ## get the simtime
 
 <pre>simtime_t time = simTime();</pre>
+
+## get the position of a node that uses mobility
+
+<pre>
+Coord* back;
+//getPosition();
+BasePhyLayer* phy = FindModule<BasePhyLayer*>::findSubModule(this);
+ChannelMobilityPtrType pMobType = phy->getMobilityModule();
+if(pMobType != NULL){
+    back = new Coord(pMobType->getCurrentPosition());
+}
+</pre>
