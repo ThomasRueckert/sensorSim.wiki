@@ -13,3 +13,7 @@ for ( int i = 0; i < count; i++) {
     send(mseg, "worldDataGate$o");
 }
 </pre>
+
+## get the simtime
+
+<pre>simtime_t time = simTime();</pre>
