@@ -1,14 +1,15 @@
 #### get modules fields
 
 <pre>
+
 cClassDescriptor* thisDescr = cClassDescriptor::getDescriptorFor(this);
 int count = thisDescr->getFieldCount(this);
 
-for ( int i = 0; i < count; i++) {
+for ( int i = 0; i &lt; count; i++) {
     std::stringstream s;
     //i = 17: displaystring
-    s << i <<" " << thisDescr->getFieldName(this, i) << " " << thisDescr->getFieldAsString(this, i, 0);
-    s << i << " " << thisDescr->getFieldName(this, i);
+    s &lt;&lt; i &lt;&lt;" " &lt;&lt; thisDescr->getFieldName(this, i) &lt;&lt; " " &lt;&lt; thisDescr->getFieldAsString(this, i, 0);
+    s &lt;&lt; i &lt;&lt; " " &lt;&lt; thisDescr->getFieldName(this, i);
     cMessage *mseg = new cMessage(s.str().c_str());
     send(mseg, "worldDataGate$o");
 }
@@ -23,9 +24,9 @@ for ( int i = 0; i < count; i++) {
 ##### Allgemein
 
 <pre>
-#include <FindModule.h>
+#include &lt;FindModule.h&gt;
 
-[Classname]* testtype = FindModule<[Classname]*>::findSubModule(this);
+[Classname]* testtype = FindModule&lt;[Classname]*&gt;::findSubModule(this);
 </pre>
 
 ##### get the position of a node that uses mobility
@@ -33,18 +34,18 @@ for ( int i = 0; i < count; i++) {
 <pre>
 Coord* back;
 //getPosition();
-BasePhyLayer* phy = FindModule<BasePhyLayer*>::findSubModule(this);
-ChannelMobilityPtrType pMobType = phy->getMobilityModule();
+BasePhyLayer* phy = FindModule&lt;BasePhyLayer*&gt;::findSubModule(this);
+ChannelMobilityPtrType pMobType = phy-&gt;getMobilityModule();
 if(pMobType != NULL){
-    back = new Coord(pMobType->getCurrentPosition());
+    back = new Coord(pMobType-&gt;getCurrentPosition());
 }
 </pre>
 
 ##### get the nodetype which subclass componenttype
 
 <pre>
-NodeType* testtype = FindModule<NodeType*>::findSubModule(this);
-this->setComponentType(testtype);
+NodeType* testtype = FindModule&lt;NodeType*&gt;::findSubModule(this);
+this-&gt;setComponentType(testtype);
 </pre>
 
 #### using the object  list of cmessage
@@ -54,7 +55,7 @@ this->setComponentType(testtype);
 <pre>
     cMessage *newmsg = new cMessage("any name");
     SimpleCoord *coord = new SimpleCoord("pos", position);
-    newmsg->getParList().add(coord);
+    newmsg-&gt;getParList().add(coord);
     send(newmsg, "toWorld$o");
 </pre>
 
@@ -62,9 +63,9 @@ this->setComponentType(testtype);
 
 <pre>
     SimpleCoord *array = (SimpleCoord*) msg->getParList().remove("pos");
-    //double x = par->x;
-    //double y = par->y;
-    string name = msg->getName();
+    //double x = par-&gt;x;
+    //double y = par-&gt;y;
+    string name = msg-&gt;getName();
     delete msg;
     delete array;
 </pre>
