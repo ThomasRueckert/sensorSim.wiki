@@ -15,9 +15,15 @@ for ( int i = 0; i &lt; count; i++) {
 }
 </pre>
 
-#### get the simtime
+#### simtime
+
+##### get the sim time
 
 <pre>simtime_t time = simTime();</pre>
+
+##### schedule an event at a given time
+
+<pre>scheduleAt(simTime()+delay, event);</pre>
 
 #### get an instance of a global method (like any ComponentType)
 
