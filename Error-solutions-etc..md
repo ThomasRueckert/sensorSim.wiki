@@ -51,3 +51,12 @@ source: https://groups.google.com/forum/#!topic/omnetpp/hBxu6oIM4zU
 * 'debug as' -> 'debug configuration'
 * go to tab 'Debugger' and there choose the tab 'Shared Libraries'
 * add the relative path to the lib (for example inside Module1/src/exampleNet.ned choose the path ../../SharedModule/SharedModule)
+
+
+* generate the relative path:
+ * inside 'debug configuration'
+ * go to tab 'Main'
+ * click on link '>>more'
+ * behind the edit field 'Advanced' -> 'Dynamic Library' click on the 'Browse'-Button
+ * choose the shared libraries lib-file (.so/.dll etc)
+ * then the path will appear inside the edit field 'Dynamic Library' (do not save it if the option stored in is important, just copy the path and add in like written earlier)
