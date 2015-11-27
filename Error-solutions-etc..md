@@ -44,3 +44,10 @@ or/and execute from mixim root directory:
 At the options dialogue, in the Target tab, choose Shared Library as the target type. This should make your project as library for another projects. By the way, you can also see this configuration by opening the other frameworks (such as Veins or INET) project properties."
 
 source: https://groups.google.com/forum/#!topic/omnetpp/hBxu6oIM4zU
+
+### source file not found (on debugging), all runs fine, breakspoints stop the execution, but the file can not be opened
+
+* right click on the network ned file
+* 'debug as' -> 'debug configuration'
+* go to tab 'Debugger' and there choose the tab 'Shared Libraries'
+* add the relative path to the lib (for example inside Module1/src/exampleNet.ned choose the path ../../SharedModule/SharedModule)
